@@ -1,13 +1,13 @@
 <div align="center">
 
-# 🩻 raio-x-ficha-tecnica
+# raio-x-ficha-tecnica
 
 ```
 $ raio-x scan --categoria baterias
 [api]  1.3k anúncios lidos
 [gap]  412 com atributos faltando (voltagem, capacidade, compatibilidade…)
 [ai]   sugestões geradas a partir de título + descrição
-[xlsx] correcoes.xlsx exportado ✔
+[xlsx] correcoes.xlsx exportado ok
 ```
 
 **Auditor de ficha técnica de anúncios do Mercado Livre com sugestões por IA.**
@@ -51,4 +51,4 @@ App local (FastAPI + UI web) que:
 
 ---
 
-<sub>🔒 vitrine · código privado porque é ferramenta interna de operação.</sub>
+<sub>vitrine · código privado porque é ferramenta interna de operação.</sub>
